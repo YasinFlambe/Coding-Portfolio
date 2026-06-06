@@ -1,4 +1,4 @@
-Subjects = []
+Subjects = [] #This is an empty list to store the details of each subject
 print("This is a simple Grade Average Program")
 name = input("What is your name? ")
 Number_Subjects = int(input(f"How many Subjects do you do, {name}? "))
